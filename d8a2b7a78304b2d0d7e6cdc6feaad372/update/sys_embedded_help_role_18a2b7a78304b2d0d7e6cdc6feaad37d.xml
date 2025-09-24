@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_77413_cicd_dem_0.admin" name="x_77413_cicd_dem_0.admin">18a2b7a78304b2d0d7e6cdc6feaad37a</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-24 07:39:56</sys_created_on>
+        <sys_id>18a2b7a78304b2d0d7e6cdc6feaad37d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>18a2b7a78304b2d0d7e6cdc6feaad37a</sys_name>
+        <sys_package display_value="CICD Demo App" source="x_77413_cicd_dem_0">d8a2b7a78304b2d0d7e6cdc6feaad372</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CICD Demo App">d8a2b7a78304b2d0d7e6cdc6feaad372</sys_scope>
+        <sys_update_name>sys_embedded_help_role_18a2b7a78304b2d0d7e6cdc6feaad37d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-24 07:39:56</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

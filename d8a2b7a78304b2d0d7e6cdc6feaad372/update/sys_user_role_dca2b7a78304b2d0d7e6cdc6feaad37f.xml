@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Default user role</description>
+        <elevated_privilege>false</elevated_privilege>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_77413_cicd_dem_0.user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>user</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-24 07:39:56</sys_created_on>
+        <sys_id>dca2b7a78304b2d0d7e6cdc6feaad37f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_77413_cicd_dem_0.user</sys_name>
+        <sys_package display_value="CICD Demo App" source="x_77413_cicd_dem_0">d8a2b7a78304b2d0d7e6cdc6feaad372</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="CICD Demo App">d8a2b7a78304b2d0d7e6cdc6feaad372</sys_scope>
+        <sys_update_name>sys_user_role_dca2b7a78304b2d0d7e6cdc6feaad37f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-24 07:39:56</sys_updated_on>
+    </sys_user_role>
+</record_update>
